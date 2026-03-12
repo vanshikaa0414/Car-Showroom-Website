@@ -1,0 +1,190 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EliteDrive | Collection</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root { --accent: #ff3e3e; --sidebar-w: 260px; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+body { background: #0f172a; color: white; display: flex; }
+
+/* NAV BAR */
+nav { 
+display: flex; justify-content: space-between; align-items: center; 
+padding: 0 40px; height: 80px; background: #020617; 
+position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid #1e293b; 
+}
+
+.logo { font-size: 24px; font-weight: 800; text-decoration: none; color: white; }
+.logo span { color: var(--accent); }
+
+.nav-links { display: flex; list-style: none; gap: 30px; }
+.nav-links a { text-decoration: none; color: #cbd5e1; font-weight: 600; font-size: 14px; }
+.nav-links a:hover { color: var(--accent); }
+
+.search-box { background: #1e293b; padding: 8px 15px; border-radius: 20px; border: 1px solid #334155; }
+.search-box input { background: transparent; border: none; color: white; outline: none; width: 180px; }
+
+/* SIDEBAR */
+
+.sidebar { 
+position: fixed; left: 0; top: 80px; width: var(--sidebar-w); 
+height: 100vh; background: #020617; border-right: 1px solid #1e293b; 
+padding: 30px 20px; 
+}
+
+.sidebar h4 { font-size: 11px; color: #64748b; text-transform: uppercase; margin-bottom: 20px; letter-spacing: 1px; }
+
+.brand-link { 
+display: flex; align-items: center; gap: 15px; padding: 12px; 
+text-decoration: none; color: white; border-radius: 10px; transition: 0.3s; margin-bottom: 8px;
+}
+
+.brand-link:hover { background: #1e293b; border-left: 4px solid var(--accent); }
+
+.brand-link img { width: 25px; height: 25px; filter: brightness(0) invert(1); }
+
+/* MAIN */
+
+main { margin-left: var(--sidebar-w); margin-top: 80px; padding: 40px; width: 100%; }
+
+.page-header { margin-bottom: 30px; border-bottom: 2px solid #1e293b; padding-bottom: 15px; }
+
+/* GRID */
+
+.car-grid { 
+display: grid; 
+grid-template-columns: repeat(4, 1fr); 
+gap: 25px; 
+}
+
+.car-card { background: #020617; border-radius: 12px; overflow: hidden; border: 1px solid #1e293b; transition: 0.3s; }
+
+.car-card:hover { transform: translateY(-5px); border-color: var(--accent); }
+
+.car-card img { width: 100%; height: 180px; object-fit: cover; }
+
+.info { padding: 15px; }
+
+.info h4 { font-size: 16px; margin-bottom: 5px; }
+
+.info p { color: #22c55e; font-weight: 700; font-size: 14px; }
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<a href="index.html" class="logo">Elite<span>Drive</span></a>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="sedans.html">Sedans</a></li>
+<li><a href="luxury.html">Luxury</a></li>
+<li><a href="suv.html">SUV</a></li>
+<li><a href="electric.html">Electric</a></li>
+</ul>
+
+<div class="search-box">
+<input type="text" placeholder="Search models...">
+</div>
+
+</nav>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<h4>Filter by Brands</h4>
+
+<a href="bmw.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg">
+<span>BMW</span>
+</a>
+
+<a href="audi.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Audi-Logo_2016.svg">
+<span>Audi</span>
+</a>
+
+<a href="mercedes.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg">
+<span>Mercedes</span>
+</a>
+
+<a href="tesla.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg">
+<span>Tesla</span>
+</a>
+
+<a href="porsche.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/en/8/8c/Porsche_logo.svg">
+<span>Porsche</span>
+</a>
+
+</aside>
+
+<main>
+
+<div class="page-header">
+<h1>Porsche Brand Collection</h1>
+</div>
+
+<div class="car-grid">
+
+<div class="car-card">
+<img src="https://static1.topspeedimages.com/wordpress/wp-content/uploads/2024/05/2025-porsche-911-cabriolet.jpg">
+<div class="info"><h4>Porsche 911</h4><p>₹1.86 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.C8NCQNjzeghFftqmEv5jHQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3">
+<div class="info"><h4>Porsche Taycan</h4><p>₹1.53 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://hips.hearstapps.com/hmg-prod/images/2024-porsche-panamera-turbo-s-e-hybrid-101
+-670fd23801afa.jpg?crop=0.629xw:0.472xh;0.209xw,0.344xh&resize=1200:*">
+<div class="info"><h4>Porsche Panamera</h4><p>₹1.68 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://s1.cdn.autoevolution.com/images/gallery/PORSCHE-Macan-GTS-5537_8.jpeg">
+<div class="info"><h4>Porsche Macan</h4><p>₹88.00 Lakh</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://static1.hotcarsimages.com/wordpress/
+wp-content/uploads/2024/02/porsche-cayenne-turbo-gt-front-3_4-angle.jpg">
+<div class="info"><h4>Porsche Cayenne</h4><p>₹1.36 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://assets-eu-01.kc-usercontent.com/3b3d460e-c5ae-0195-6b86-3ac7fb9d52db
+/6dcdbb86-b73b-43cf-84de-f1b5f56a61c9/Porsche%20718%20Cayman%20(12).jpg">
+<div class="info"><h4>Porsche 718 Cayman</h4><p>₹1.48 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://www.motortrend.com/uploads/2022/02/2022-Porsche-718-Boxster-PVOTY22-18.jpg">
+<div class="info"><h4>Porsche 718 Boxster</h4><p>₹1.52 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://images.carexpert.com.au/resize/3000/-/
+app/uploads/2022/10/2023-Porsche-Taycan-4-Cross-Turismo-1.jpg">
+<div class="info"><h4>Porsche Taycan Cross Turismo</h4><p>₹1.74 Cr</p></div>
+</div>
+
+</div>
+
+</main>
+
+</body>
+</html>
+```

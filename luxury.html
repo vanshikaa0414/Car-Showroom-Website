@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EliteDrive | Collection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root { --accent: #ff3e3e; --sidebar-w: 260px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { background: #0f172a; color: white; display: flex; }
+
+        /* NAV BAR */
+        nav { 
+            display: flex; justify-content: space-between; align-items: center; 
+            padding: 0 40px; height: 80px; background: #020617; 
+            position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid #1e293b; 
+        }
+        .logo { font-size: 24px; font-weight: 800; text-decoration: none; color: white; }
+        .logo span { color: var(--accent); }
+        .nav-links { display: flex; list-style: none; gap: 30px; }
+        .nav-links a { text-decoration: none; color: #cbd5e1; font-weight: 600; font-size: 14px; }
+        .nav-links a:hover { color: var(--accent); }
+
+        .search-box { background: #1e293b; padding: 8px 15px; border-radius: 20px; border: 1px solid #334155; }
+        .search-box input { background: transparent; border: none; color: white; outline: none; width: 180px; }
+
+        /* SIDEBAR */
+        .sidebar { 
+            position: fixed; left: 0; top: 80px; width: var(--sidebar-w); 
+            height: 100vh; background: #020617; border-right: 1px solid #1e293b; 
+            padding: 30px 20px; 
+        }
+        .sidebar h4 { font-size: 11px; color: #64748b; text-transform: uppercase; margin-bottom: 20px; letter-spacing: 1px; }
+        .brand-link { 
+            display: flex; align-items: center; gap: 15px; padding: 12px; 
+            text-decoration: none; color: white; border-radius: 10px; transition: 0.3s; margin-bottom: 8px;
+        }
+        .brand-link:hover { background: #1e293b; border-left: 4px solid var(--accent); }
+        .brand-link img { width: 25px; height: 25px; filter: brightness(0) invert(1); }
+
+        /* MAIN GRID AREA */
+        main { margin-left: var(--sidebar-w); margin-top: 80px; padding: 40px; width: 100%; }
+        .page-header { margin-bottom: 30px; border-bottom: 2px solid #1e293b; padding-bottom: 15px; }
+        
+        /* 4 IMAGES PER ROW */
+        .car-grid { 
+            display: grid; 
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 25px; 
+        }
+        .car-card { background: #020617; border-radius: 12px; overflow: hidden; border: 1px solid #1e293b; transition: 0.3s; }
+        .car-card:hover { transform: translateY(-5px); border-color: var(--accent); }
+        .car-card img { width: 100%; height: 180px; object-fit: cover; }
+        .info { padding: 15px; }
+        .info h4 { font-size: 16px; margin-bottom: 5px; }
+        .info p { color: #22c55e; font-weight: 700; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html" class="logo">Elite<span>Drive</span></a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sedans.html">Sedans</a></li>
+        <li><a href="luxury.html">Luxury</a></li>
+        <li><a href="suv.html">SUV</a></li>
+        <li><a href="electric.html">Electric</a></li>
+    </ul>
+    <div class="search-box">
+        <input type="text" placeholder="Search models...">
+    </div>
+</nav>
+
+<aside class="sidebar">
+    <h4>Filter by Brands</h4>
+    <a href="bmw.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg">
+<span>BMW</span>
+</a>
+
+<a href="audi.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Audi-Logo_2016.svg">
+<span>Audi</span>
+</a>
+
+<a href="mercedes.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg">
+<span>Mercedes</span>
+</a>
+
+<a href="tesla.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg">
+<span>Tesla</span>
+</a>
+
+<a href="porsche.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Porsche-Logo.svg">
+<span>Porsche</span>
+</a>
+</aside>
+
+<main>
+    <div class="page-header">
+        <h1>Luxury Collection</h1> <p style="color: #94a3b8;">Showing 20 premium vehicles</p>
+    </div>
+
+    <div class="car-grid">
+        <div class="car-card"><img src="https://tse4.mm.bing.net/th/id/OIP.jmAdgmmeySH9OIVXOpJZSAHaDV?rs=1&pid=ImgDetMain&o=7&rm=3"><div class="info"><h4>BMW 3 Series Gran Limousine</h4><p>₹65.00 Lakh</p></div></div>
+        <div class="car-card"><img src="https://th.bing.com/th/id/OIP.9PNjruKztD9bIozd7pRRhgHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"><div class="info"><h4>Volvo S90</h4><p>₹72.00 Lakh</p></div></div>
+        <div class="car-card"><img src="https://hips.hearstapps.com/hmg-prod/images/2024-mercedes-benz-e350-101-665e31f3e76cc.jpg?crop=0.732xw:0.548xh;0.128xw,0.276xh&resize=1200:*"><div class="info"><h4>Mercedes Benz E-Class</h4><p>₹88.00 Lakh</p></div></div>
+        <div class="car-card"><img src="https://th.bing.com/th/id/OIP.8veE3KcspOouzt1M1ZeVJgHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"><div class="info"><h4>BMW 5 Series</h4><p>₹95.00 Lakh</p></div></div>
+        
+        <div class="car-card"><img src="https://th.bing.com/th/id/OIP.-DtxcjSnzMa-n_1gOJe5sQHaEH?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"><div class="info"><h4>Lexus LS</h4><p>₹1.20 Cr</p></div></div>
+        <div class="car-card"><img src="https://th.bing.com/th/id/OIP.JyBIchW3N7w5dfnZ63UrUgHaEJ?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"><div class="info"><h4>BMW i7</h4><p>₹2.03 Cr</p></div></div>
+        <div class="car-card"><img src="https://th.bing.com/th/id/OIP.Qh4xeK-jP4mrgHd23Y1D7gHaE8?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"><div class="info"><h4>Maserati Quattroporte</h4><p>₹2.10 Cr</p></div></div>
+        <div class="car-card"><img src="https://cdn.motor1.com/images/mgl/Q12WY/s1/2021-mercedes-maybach-s-class.jpg"><div class="info"><h4>Mercedes-Maybach S-Class</h4><p>₹2.70 Cr</p></div></div>
+
+        </div>
+</main>
+
+</body>
+</html>

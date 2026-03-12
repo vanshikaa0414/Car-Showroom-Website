@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Dream Wheels | Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+             --accent: #ff3e3e; 
+             --dark: #0f172a; 
+             --sidebar-w: 260px; 
+            }
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box;
+             font-family: 'Plus Jakarta Sans', sans-serif;
+         }
+        body {
+             background: #0f172a; 
+             color: white; 
+             display: flex; 
+             flex-direction: column; 
+            }
+
+        nav { 
+            display: flex; justify-content: space-between; align-items: center; 
+            padding: 0 40px; height: 80px; background: #020617; 
+            position: fixed; width: 100%; top: 0; z-index: 1000; border-bottom: 1px solid #1e293b; 
+        }
+        .logo { 
+            font-size: 24px; font-weight: 800; text-decoration: none; color: white; 
+        }
+        .logo span {
+             color: var(--accent);
+             }
+        
+        .nav-links { 
+            display: flex; list-style: none; gap: 30px;
+         }
+        .nav-links a { 
+            text-decoration: none; color: #cbd5e1; font-weight: 600; 
+        }
+        .nav-links a:hover {
+             color: var(--accent); 
+            }
+
+        .search-box {
+             background: #1e293b; padding: 8px 15px; border-radius: 20px; display: flex; align-items: center;
+             }
+        .search-box input { 
+            background: transparent; border: none; color: white; outline: none; width: 180px;
+         }
+
+        .sidebar { 
+            position: fixed; left: 0; top: 80px; width: var(--sidebar-w); 
+            height: 100vh; background: #020617; border-right: 1px solid #1e293b; 
+            padding: 30px 20px; 
+        }
+        .sidebar h4 { 
+            font-size: 12px; color: #64748b; text-transform: uppercase; margin-bottom: 20px; 
+        }
+        .brand-link { 
+            display: flex; align-items: center; gap: 15px; padding: 12px; 
+            text-decoration: none; color: white; border-radius: 10px; transition: 0.3s; margin-bottom: 5px;
+        }
+        .brand-link:hover { 
+            background: var(--accent); 
+        }
+        .brand-link img {
+             width: 30px; height: 30px; filter: brightness(0) invert(1); 
+            }
+
+        main {
+             margin-left: var(--sidebar-w); margin-top: 80px; padding: 40px;
+             }
+        .hero { 
+            height: 400px; background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover; border-radius: 20px; display: flex; align-items: center; justify-content: center; text-align: center;
+        }
+
+        .grid-title {
+             margin: 40px 0 20px; font-size: 28px;
+             }
+        .car-grid {
+             display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+             }
+        .car-card {
+             background: #020617; border-radius: 15px; overflow: hidden; border: 1px solid #1e293b; 
+            }
+        .car-card img { 
+            width: 100%; height: 180px; object-fit: cover; 
+        }
+        .p-info { 
+            padding: 15px; 
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html" class="logo">Elite<span>Drive</span></a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sedans.html">Sedans</a></li>
+        <li><a href="luxury.html">Luxury</a></li>
+        <li><a href="suv.html">SUV</a></li>
+        <li><a href="electric.html">Electric</a></li>
+    </ul>
+    <div class="search-box">
+        <input type="text" placeholder="Search brands...">
+    </div>
+</nav>
+
+<aside class="sidebar">
+    <h4>Filter by Brands</h4>
+    <a href="bmw.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg">
+<span>BMW</span>
+</a>
+
+<a href="audi.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Audi-Logo_2016.svg">
+<span>Audi</span>
+</a>
+
+<a href="mercedes.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg">
+<span>Mercedes</span>
+</a>
+
+<a href="tesla.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg">
+<span>Tesla</span>
+</a>
+
+<a href="porsche.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Porsche-Logo.svg">
+<span>Porsche</span>
+</a>
+</aside>
+
+<main>
+    <section class="hero">
+        <h1>Welcome to Dream Wheels</h1>
+    </section>
+
+    <h2 class="grid-title">Top Collections</h2>
+    <div class="car-grid">
+        <div class="car-card">
+            <img src="https://www.motortrend.com/files/671009706009ab00079dfbaa/001-2025-mercedes-benz-e350-4matic-front-view.jpg" alt="car">
+            <div class="p-info"><h4>Mercedes Benz E-Class</h4><p>₹80.00 Lakh</p></div>
+        </div>
+        <div class="car-card">
+            <img src="https://th.bing.com/th/id/OIP.U5FGWeSjoF8zUV1iWU4HpwHaE8?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="car">
+            <div class="p-info"><h4>BMW X5</h4><p>₹95.00 Lakh</p></div>
+        </div>
+        <div class="car-card">
+            <img src="https://th.bing.com/th/id/OIP.UwhEUWbYv2biiopNJLAUoQHaEF?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="car">
+            <div class="p-info"><h4>Porsche Macan</h4><p>₹1.20 Cr</p></div>
+        </div>
+        <div class="car-card">
+            <img src="https://cdn.motor1.com/images/mgl/W8M4Go/s1/2015-lamborghini-veneno-roadster.jpg" alt="car">
+            <div class="p-info"><h4>Lamborghini Veneno Roadster</h4><p>$4 million</p></div>
+        </div>
+        </div>
+</main>
+
+</body>
+</html>

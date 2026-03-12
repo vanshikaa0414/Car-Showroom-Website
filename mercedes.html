@@ -1,0 +1,263 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>EliteDrive | Mercedes Collection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root { --accent:#ff3e3e; --sidebar-w:260px; }
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Plus Jakarta Sans',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+display:flex;
+}
+
+/* NAV BAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 40px;
+height:80px;
+background:#020617;
+position:fixed;
+width:100%;
+top:0;
+border-bottom:1px solid #1e293b;
+}
+
+.logo{
+font-size:24px;
+font-weight:800;
+text-decoration:none;
+color:white;
+}
+
+.logo span{color:var(--accent);}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#cbd5e1;
+font-weight:600;
+}
+
+.nav-links a:hover{color:var(--accent);}
+
+/* SIDEBAR */
+
+.sidebar{
+position:fixed;
+left:0;
+top:80px;
+width:var(--sidebar-w);
+height:100vh;
+background:#020617;
+border-right:1px solid #1e293b;
+padding:30px 20px;
+}
+
+.sidebar h4{
+font-size:11px;
+color:#64748b;
+margin-bottom:20px;
+}
+
+.brand-link{
+display:flex;
+align-items:center;
+gap:15px;
+padding:12px;
+text-decoration:none;
+color:white;
+border-radius:10px;
+margin-bottom:8px;
+}
+
+.brand-link:hover{
+background:#1e293b;
+border-left:4px solid var(--accent);
+}
+
+.brand-link img{
+width:25px;
+height:25px;
+}
+
+/* MAIN */
+
+main{
+margin-left:var(--sidebar-w);
+margin-top:80px;
+padding:40px;
+width:100%;
+}
+
+.page-header{
+margin-bottom:30px;
+border-bottom:2px solid #1e293b;
+padding-bottom:15px;
+}
+
+/* GRID */
+
+.car-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.car-card{
+background:#020617;
+border-radius:12px;
+overflow:hidden;
+border:1px solid #1e293b;
+}
+
+.car-card:hover{
+transform:translateY(-5px);
+border-color:var(--accent);
+}
+
+.car-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.info{padding:15px;}
+
+.info h4{margin-bottom:5px;}
+
+.info p{
+color:#22c55e;
+font-weight:700;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<a href="index.html" class="logo">Elite<span>Drive</span></a>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="sedans.html">Sedans</a></li>
+<li><a href="luxury.html">Luxury</a></li>
+<li><a href="suv.html">SUV</a></li>
+<li><a href="electric.html">Electric</a></li>
+</ul>
+
+</nav>
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<h4>Filter by Brands</h4>
+
+<a href="bmw.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg">
+<span>BMW</span>
+</a>
+
+<a href="audi.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Audi-Logo_2016.svg">
+<span>Audi</span>
+</a>
+
+<a href="mercedes.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg">
+<span>Mercedes</span>
+</a>
+
+<a href="tesla.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg">
+<span>Tesla</span>
+</a>
+
+<a href="porsche.html" class="brand-link">
+<img src="https://upload.wikimedia.org/wikipedia/en/8/8c/Porsche_logo.svg">
+<span>Porsche</span>
+</a>
+
+</aside>
+
+<main>
+
+<div class="page-header">
+<h1>Mercedes Brand Collection</h1>
+</div>
+
+<div class="car-grid">
+
+<div class="car-card">
+<img src="https://ik.imagekit.io/girnar/sayaratbay/large/gallery/exterior/26/257/mercedes-
+benz-c-class-sedan-medium-angle-front-view-935908.jpg">
+<div class="info"><h4>Mercedes C-Class</h4><p>₹60.00 Lakh</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://media.ed.edmunds-media.com/mercedes-benz/e-class/
+2025/oem/2025_mercedes-benz_e-class_sedan_amg-e-53-hybrid_fq_oem_1_1280.jpg">
+<div class="info"><h4>Mercedes E-Class</h4><p>₹82.00 Lakh</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://static0.carbuzzimages.com/wordpress/wp-content
+/uploads/2025/04/2025-mercedes-benz-s-class-25c0081_002.jpg">
+<div class="info"><h4>Mercedes S-Class</h4><p>₹1.79 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://cdn.motor1.com/images/mgl/E6WNzB/s1/2024-mercedes-amg-gla-45-s.jpg">
+<div class="info"><h4>Mercedes GLA</h4><p>₹50.00 Lakh</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://cdn.motor1.com/images/mgl/0eEVW9/s1/mercedes-glc-eq-2025.jpg">
+<div class="info"><h4>Mercedes GLC</h4><p>₹75.00 Lakh</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://vehicle-images.dealerinspire.com/da77-11000427/
+4JGFD6BB9SB362010/dba840fb8b7ff771815760442964846c.jpg">
+<div class="info"><h4>Mercedes GLE</h4><p>₹1.05 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://cdn.motor1.com/images/mgl/MkJg48/s1/the-mercedes-benz-eqs-manufaktur-signature-edition.jpg">
+<div class="info"><h4>Mercedes EQS</h4><p>₹1.62 Cr</p></div>
+</div>
+
+<div class="car-card">
+<img src="https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i7QAhDgPSfak/v1/-1x-1.jpg">
+<div class="info"><h4>Mercedes AMG GT</h4><p>₹2.40 Cr</p></div>
+</div>
+
+</div>
+
+</main>
+
+</body>
+</html>
+```
